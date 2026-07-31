@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+
+body {
+  @apply bg-paper text-ink font-body antialiased dark:bg-paper-dark dark:text-ink-dark;
+}
+
+h1, h2, h3 { font-family: '"Fraunces"', serif; }
+
+::selection { background-color: #E8A33D; color: #1E2333; }
+
+:focus-visible {
+  outline: 2px solid #2F4159;
+  outline-offset: 2px;
+}
+
+.dark :focus-visible {
+  outline-color: #E8A33D;
+}
+
+/* line clamp utility fallback */
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
